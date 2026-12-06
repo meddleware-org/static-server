@@ -6,6 +6,10 @@ Versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.15] - 2026-12-06
+
+- The Go build image is the current `golang:1.26.11-bookworm` digest; the page tests' lock file is refreshed (cross-spawn and ws advisories). No behaviour change.
+
 ## [0.1.14] - 2026-11-27
 
 ### Fixed
