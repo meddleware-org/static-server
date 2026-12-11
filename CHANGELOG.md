@@ -6,6 +6,10 @@ Versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.16] - 2026-12-11
+
+- Go 1.26.12 (toolchain and builder image): fixes GO-2026-7037 and GO-2026-7049 in `net/http`, which govulncheck reported against 1.26.11.
+
 ## [0.1.15] - 2026-12-06
 
 - The Go build image is the current `golang:1.26.11-bookworm` digest; the page tests' lock file is refreshed (cross-spawn and ws advisories). No behaviour change.
